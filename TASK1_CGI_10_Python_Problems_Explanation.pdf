@@ -1,0 +1,922 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<<
+/Producer (pypdf)
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Count 5
+/Kids [ 4 0 R 10 0 R 13 0 R 16 0 R 19 0 R ]
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
+endobj
+4 0 obj
+<<
+/Contents 5 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 7 0 R
+/F2 8 0 R
+/F3 9 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+5 0 obj
+<<
+/Length 4037
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 8 Tf 9.6 TL ET
+.443137 .501961 .588235 rg
+BT 1 0 0 1 42.51969 22.67717 Tm (CGI Python Programming Assessment) Tj T* ET
+BT 1 0 0 1 527.4039 22.67717 Tm (Page 1) Tj T* ET
+Q
+q
+1 0 0 1 48.51969 773.2047 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 5 Tm /F2 18 Tf 23 TL 83.58111 0 Td (CGI Python Programming Assessment) Tj T* -83.58111 0 Td ET
+Q
+Q
+q
+1 0 0 1 48.51969 754.2047 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F1 9 Tf 13 TL (10 Problems \227 Code, Output and Explanation) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 743.2047 cm
+Q
+q
+1 0 0 1 48.51969 715.2047 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (Problem 1) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 700.2047 cm
+q
+.152941 .4 .470588 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (CODE) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 589.2047 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 0 100.7 Tm /F3 7.3 Tf 9 TL (import string) Tj T* (text = "python is easy and python is powerful") Tj T* (text = text.lower\(\)) Tj T* (text = text.translate\(str.maketrans\("", "", string.punctuation\)\)) Tj T* (words = text.split\(\)) Tj T* (word_count = {}) Tj T* (for word in words:) Tj T* (    if word in word_count:) Tj T* (        word_count[word] += 1) Tj T* (    else:) Tj T* (        word_count[word] = 1) Tj T* (        print\(word_count\)) Tj T* ET
+Q
+q
+1 0 0 1 48.51969 575.2047 cm
+q
+.152941 .4 .470588 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (OUTPUT) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 562.9047 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F3 7.5 Tf 9.3 TL ({'python': 2, 'is': 2, 'easy': 1, 'and': 1, 'powerful': 1}) Tj T* ET
+Q
+q
+1 0 0 1 48.51969 548.9047 cm
+q
+.152941 .4 .470588 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (EXPLANATION) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 516.9047 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 17 Tm /F1 9 Tf 13 TL -0.087046 Tw (The program converts the text to lowercase and removes punctuation. split\(\) separates the paragraph into words. A dictionary) Tj T* 0 Tw (stores each word and its count. If a word already exists, its count increases; otherwise, it is added with count 1.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 501.9047 cm
+Q
+q
+1 0 0 1 48.51969 473.9047 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (Problem 2) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 458.9047 cm
+q
+.152941 .4 .470588 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (CODE) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 329.9047 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 0 118.7 Tm /F3 7.3 Tf 9 TL (#Problem 2: Remove Duplicate Employee Records) Tj T* (employees = [) Tj T* ({"id": 101, "name": "Raj", "salary": 40000},) Tj T* ({"id": 102, "name": "Ram", "salary": 50000},) Tj T* ({"id": 101, "name": "Raj", "salary": 40000},) Tj T* ({"id": 103, "name": "John", "salary": 60000}) Tj T* (]) Tj T* (unique_employees = []) Tj T* (seen_ids = set\(\)) Tj T* (for employee in employees:) Tj T* (    if employee["id"] not in seen_ids:) Tj T* (        unique_employees.append\(employee\)) Tj T* (        seen_ids.add\(employee["id"]\)) Tj T* (        print\(unique_employees\)) Tj T* ET
+Q
+q
+1 0 0 1 48.51969 315.9047 cm
+q
+.152941 .4 .470588 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (OUTPUT) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 266.4047 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 0 39 Tm /F3 7.5 Tf 9.3 TL ([) Tj T* (    {'id': 101, 'name': 'Raj', 'salary': 40000},) Tj T* (    {'id': 102, 'name': 'Ram', 'salary': 50000},) Tj T* (    {'id': 103, 'name': 'John', 'salary': 60000}) Tj T* (]) Tj T* ET
+Q
+q
+1 0 0 1 48.51969 252.4047 cm
+q
+.152941 .4 .470588 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (EXPLANATION) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 220.4047 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 17 Tm /F1 9 Tf 13 TL (The set seen_ids keeps track of employee IDs already processed. The loop adds an employee only if the ID is not already in) Tj T* (the set. This removes duplicate employee records while preserving the first occurrence and original order.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 205.4047 cm
+Q
+ 
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+n
+34.01575 14.17323 212.5984 19.84252 re
+f*
+Q
+
+
+endstream
+endobj
+6 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+7 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+8 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+9 0 obj
+<<
+/BaseFont /Courier
+/Encoding /WinAnsiEncoding
+/Name /F3
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+10 0 obj
+<<
+/Contents 11 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 12 0 R
+/F2 8 0 R
+/F3 9 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+11 0 obj
+<<
+/Length 3789
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 8 Tf 9.6 TL ET
+.443137 .501961 .588235 rg
+BT 1 0 0 1 42.51969 22.67717 Tm (CGI Python Programming Assessment) Tj T* ET
+BT 1 0 0 1 527.4039 22.67717 Tm (Page 2) Tj T* ET
+Q
+q
+1 0 0 1 48.51969 780.2047 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (Problem 3) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 765.2047 cm
+q
+.152941 .4 .470588 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (CODE) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 636.2047 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 0 118.7 Tm /F3 7.3 Tf 9 TL (#Problem 3: Read JSON File and Filter Employees) Tj T* (import json) Tj T* (try:) Tj T* (    with open\("data/employees.json", "r"\) as file:) Tj T* (        employees = json.load\(file\)) Tj T* (        filtered_employees = []) Tj T* (        for employee in employees:) Tj T* (            if employee["salary"] > 50000:) Tj T* (                filtered_employees.append\(employee\)) Tj T* (                print\(filtered_employees\)) Tj T* (            except FileNotFoundError:) Tj T* (                print\("Error: JSON file not found"\)) Tj T* (            except json.JSONDecodeError:) Tj T* (                print\("Error: Invalid JSON format"\)) Tj T* ET
+Q
+q
+1 0 0 1 48.51969 622.2047 cm
+q
+.152941 .4 .470588 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (OUTPUT) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 582.0047 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 0 29.7 Tm /F3 7.5 Tf 9.3 TL ([) Tj T* (    {'id': 102, 'name': 'Ram', 'salary': 60000},) Tj T* (    {'id': 103, 'name': 'John', 'salary': 75000}) Tj T* (]) Tj T* ET
+Q
+q
+1 0 0 1 48.51969 568.0047 cm
+q
+.152941 .4 .470588 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (EXPLANATION) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 536.0047 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 17 Tm /F1 9 Tf 13 TL (json.load\(\) reads employee records from the JSON file. The loop selects employees whose salary is greater than 50000.) Tj T* (FileNotFoundError handles a missing file, and JSONDecodeError handles invalid JSON content.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 521.0047 cm
+Q
+q
+1 0 0 1 48.51969 493.0047 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (Problem 4) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 478.0047 cm
+q
+.152941 .4 .470588 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (CODE) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 349.0047 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 0 118.7 Tm /F3 7.3 Tf 9 TL (#Problem 4: Find the Second-Highest Number) Tj T* (numbers = [10, 25, 30, 45, 30, 20]) Tj T* (highest = None) Tj T* (second_highest = None) Tj T* (for num in numbers:) Tj T* (    if highest is None or num > highest:) Tj T* (        second_highest = highest) Tj T* (        highest = num) Tj T* (    elif num != highest and \(second_highest is None or num > second_highest\):) Tj T* (        second_highest = num) Tj T* (        if second_highest is None:) Tj T* (            print\("Second-highest number does not exist"\)) Tj T* (        else:) Tj T* (            print\(second_highest\)) Tj T* ET
+Q
+q
+1 0 0 1 48.51969 335.0047 cm
+q
+.152941 .4 .470588 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (OUTPUT) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 322.7047 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F3 7.5 Tf 9.3 TL (30) Tj T* ET
+Q
+q
+1 0 0 1 48.51969 308.7047 cm
+q
+.152941 .4 .470588 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (EXPLANATION) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 276.7047 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 17 Tm /F1 9 Tf 13 TL (highest stores the largest number found so far, while second_highest stores the largest distinct number below it. The loop) Tj T* (updates these values as it checks each number. This finds the second-highest unique number without sorting.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 261.7047 cm
+Q
+ 
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+n
+34.01575 14.17323 212.5984 19.84252 re
+f*
+Q
+
+
+endstream
+endobj
+12 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+13 0 obj
+<<
+/Contents 14 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 15 0 R
+/F2 8 0 R
+/F3 9 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+14 0 obj
+<<
+/Length 4406
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 8 Tf 9.6 TL ET
+.443137 .501961 .588235 rg
+BT 1 0 0 1 42.51969 22.67717 Tm (CGI Python Programming Assessment) Tj T* ET
+BT 1 0 0 1 527.4039 22.67717 Tm (Page 3) Tj T* ET
+Q
+q
+1 0 0 1 48.51969 780.2047 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (Problem 5) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 765.2047 cm
+q
+.152941 .4 .470588 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (CODE) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 681.2047 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 0 73.7 Tm /F3 7.3 Tf 9 TL (#Problem 5: Group Coloured Balls Using a Dictionary) Tj T* (balls = ['r', 'g', 'r', 'b', 'g', 'r']) Tj T* (color_count = {}) Tj T* (for color in balls:) Tj T* (    if color in color_count:) Tj T* (        color_count[color] += 1) Tj T* (    else:) Tj T* (        color_count[color] = 1) Tj T* (        print\(color_count\)) Tj T* ET
+Q
+q
+1 0 0 1 48.51969 667.2047 cm
+q
+.152941 .4 .470588 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (OUTPUT) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 654.9047 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F3 7.5 Tf 9.3 TL ({'r': 3, 'g': 2, 'b': 1}) Tj T* ET
+Q
+q
+1 0 0 1 48.51969 640.9047 cm
+q
+.152941 .4 .470588 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (EXPLANATION) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 608.9047 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 17 Tm /F1 9 Tf 13 TL (The dictionary stores each colour as a key and its count as the value. The loop increases the count when a colour is already) Tj T* (present; otherwise, it adds that colour with a count of 1.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 593.9047 cm
+Q
+q
+1 0 0 1 48.51969 565.9047 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (Problem 6) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 550.9047 cm
+q
+.152941 .4 .470588 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (CODE) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 475.9047 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 0 64.7 Tm /F3 7.3 Tf 9 TL (#Find Common Elements Between Two Lists) Tj T* (list1 = [10, 20, 30, 40, 50]) Tj T* (list2 = [20, 40, 60, 80]) Tj T* (common_elements = []) Tj T* (for num in list1:) Tj T* (    if num in list2 and num not in common_elements:) Tj T* (        common_elements.append\(num\)) Tj T* (        print\(common_elements\)) Tj T* ET
+Q
+q
+1 0 0 1 48.51969 461.9047 cm
+q
+.152941 .4 .470588 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (OUTPUT) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 449.6047 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F3 7.5 Tf 9.3 TL ([20, 40]) Tj T* ET
+Q
+q
+1 0 0 1 48.51969 435.6047 cm
+q
+.152941 .4 .470588 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (EXPLANATION) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 403.6047 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 17 Tm /F1 9 Tf 13 TL (The loop checks every number in list1. If the number also exists in list2 and has not already been added, it is appended to) Tj T* (common_elements. This avoids duplicates and preserves the order from list1.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 388.6047 cm
+Q
+q
+1 0 0 1 48.51969 360.6047 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (Problem 7) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 345.6047 cm
+q
+.152941 .4 .470588 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (CODE) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 252.6047 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 0 82.7 Tm /F3 7.3 Tf 9 TL (#Check Whether a String Is a Palindrome) Tj T* (text = "Madam") Tj T* (cleaned_text = "") Tj T* (for char in text:) Tj T* (    if char.isalnum\(\):) Tj T* (        cleaned_text += char.lower\(\)) Tj T* (        if cleaned_text == cleaned_text[::-1]:) Tj T* (            print\("Palindrome"\)) Tj T* (        else:) Tj T* (            print\("Not a Palindrome"\)) Tj T* ET
+Q
+q
+1 0 0 1 48.51969 238.6047 cm
+q
+.152941 .4 .470588 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (OUTPUT) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 226.3047 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F3 7.5 Tf 9.3 TL (Palindrome) Tj T* ET
+Q
+q
+1 0 0 1 48.51969 212.3047 cm
+q
+.152941 .4 .470588 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (EXPLANATION) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 180.3047 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 17 Tm /F1 9 Tf 13 TL (isalnum\(\) keeps only letters and numbers, ignoring spaces and punctuation. lower\(\) makes the comparison case-insensitive.) Tj T* ([::-1] reverses the cleaned string. If both strings match, it is a palindrome.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 165.3047 cm
+Q
+ 
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+n
+34.01575 14.17323 212.5984 19.84252 re
+f*
+Q
+
+
+endstream
+endobj
+15 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+16 0 obj
+<<
+/Contents 17 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 18 0 R
+/F2 8 0 R
+/F3 9 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+17 0 obj
+<<
+/Length 3223
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 8 Tf 9.6 TL ET
+.443137 .501961 .588235 rg
+BT 1 0 0 1 42.51969 22.67717 Tm (CGI Python Programming Assessment) Tj T* ET
+BT 1 0 0 1 527.4039 22.67717 Tm (Page 4) Tj T* ET
+Q
+q
+1 0 0 1 48.51969 780.2047 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (Problem 8) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 765.2047 cm
+q
+.152941 .4 .470588 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (CODE) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 663.2047 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 0 91.7 Tm /F3 7.3 Tf 9 TL (#Problem 8: Count Vowels and Consonants) Tj T* (text = "Python Programming") Tj T* (vowels = 0) Tj T* (consonants = 0) Tj T* (for char in text.lower\(\):) Tj T* (    if char in "aeiou":) Tj T* (        vowels += 1) Tj T* (    elif char.isalpha\(\):) Tj T* (        consonants += 1) Tj T* (        print\("Vowels:", vowels\)) Tj T* (        print\("Consonants:", consonants\)) Tj T* ET
+Q
+q
+1 0 0 1 48.51969 649.2047 cm
+q
+.152941 .4 .470588 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (OUTPUT) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 627.6047 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 0 11.1 Tm /F3 7.5 Tf 9.3 TL (Vowels: 4) Tj T* (Consonants: 14) Tj T* ET
+Q
+q
+1 0 0 1 48.51969 613.6047 cm
+q
+.152941 .4 .470588 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (EXPLANATION) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 581.6047 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 17 Tm /F1 9 Tf 13 TL (The loop checks each character in lowercase. Vowels increase the vowels count. Other alphabetic characters increase the) Tj T* (consonants count. Spaces and special characters are ignored.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 566.6047 cm
+Q
+q
+1 0 0 1 48.51969 538.6047 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (Problem 9) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 523.6047 cm
+q
+.152941 .4 .470588 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (CODE) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 403.6047 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 0 109.7 Tm /F3 7.3 Tf 9 TL (#Find Duplicate Elements in a List) Tj T* (numbers = [1, 2, 3, 2, 4, 1, 2]) Tj T* (frequency = {}) Tj T* (for num in numbers:) Tj T* (    if num in frequency:) Tj T* (        frequency[num] += 1) Tj T* (    else:) Tj T* (        frequency[num] = 1) Tj T* (        duplicates = {}) Tj T* (        for num in frequency:) Tj T* (            if frequency[num] > 1:) Tj T* (                duplicates[num] = frequency[num]) Tj T* (                print\(duplicates\)) Tj T* ET
+Q
+q
+1 0 0 1 48.51969 389.6047 cm
+q
+.152941 .4 .470588 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (OUTPUT) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 377.3047 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F3 7.5 Tf 9.3 TL ({1: 2, 2: 3}) Tj T* ET
+Q
+q
+1 0 0 1 48.51969 363.3047 cm
+q
+.152941 .4 .470588 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (EXPLANATION) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 331.3047 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 17 Tm /F1 9 Tf 13 TL (The first loop counts every number using the frequency dictionary. The second loop copies only numbers whose frequency is) Tj T* (greater than 1 into duplicates. Unique numbers are not included.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 316.3047 cm
+Q
+ 
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+n
+34.01575 14.17323 212.5984 19.84252 re
+f*
+Q
+
+
+endstream
+endobj
+18 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+19 0 obj
+<<
+/Contents 20 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 21 0 R
+/F2 8 0 R
+/F3 9 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+20 0 obj
+<<
+/Length 2141
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 8 Tf 9.6 TL ET
+.443137 .501961 .588235 rg
+BT 1 0 0 1 42.51969 22.67717 Tm (CGI Python Programming Assessment) Tj T* ET
+BT 1 0 0 1 527.4039 22.67717 Tm (Page 5) Tj T* ET
+Q
+q
+1 0 0 1 48.51969 780.2047 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (Problem 10) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 765.2047 cm
+q
+.152941 .4 .470588 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (CODE) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 645.2047 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 0 109.7 Tm /F3 7.3 Tf 9 TL (#Employee Data Sorting and Filtering) Tj T* (employees = [) Tj T* ({"id": 101, "name": "Raj", "salary": 40000},) Tj T* ({"id": 102, "name": "Ram", "salary": 60000},) Tj T* ({"id": 103, "name": "John", "salary": 75000},) Tj T* ({"id": 104, "name": "Kiran", "salary": 45000}) Tj T* (]) Tj T* (filtered_employees = []) Tj T* (for employee in employees:) Tj T* (    if employee["salary"] > 40000:) Tj T* (        filtered_employees.append\(employee\)) Tj T* (        filtered_employees.sort\(key=lambda employee: employee["salary"], reverse=True\)) Tj T* (        print\(filtered_employees\)) Tj T* ET
+Q
+q
+1 0 0 1 48.51969 631.2047 cm
+q
+.152941 .4 .470588 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (OUTPUT) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 581.7047 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 0 39 Tm /F3 7.5 Tf 9.3 TL ([) Tj T* (    {'id': 103, 'name': 'John', 'salary': 75000},) Tj T* (    {'id': 102, 'name': 'Ram', 'salary': 60000},) Tj T* (    {'id': 104, 'name': 'Kiran', 'salary': 45000}) Tj T* (]) Tj T* ET
+Q
+q
+1 0 0 1 48.51969 567.7047 cm
+q
+.152941 .4 .470588 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (EXPLANATION) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 535.7047 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 17 Tm /F1 9 Tf 13 TL (The loop first filters employees whose salary is greater than 40000. sort\(\) uses salary as the sorting key, and reverse=True) Tj T* (orders salaries from highest to lowest. All employee fields are preserved.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 520.7047 cm
+Q
+ 
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+n
+34.01575 14.17323 212.5984 19.84252 re
+f*
+Q
+
+
+endstream
+endobj
+21 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+xref
+0 22
+0000000000 65535 f 
+0000000015 00000 n 
+0000000054 00000 n 
+0000000141 00000 n 
+0000000190 00000 n 
+0000000443 00000 n 
+0000004532 00000 n 
+0000004639 00000 n 
+0000004746 00000 n 
+0000004858 00000 n 
+0000004963 00000 n 
+0000005219 00000 n 
+0000009061 00000 n 
+0000009169 00000 n 
+0000009425 00000 n 
+0000013884 00000 n 
+0000013992 00000 n 
+0000014248 00000 n 
+0000017524 00000 n 
+0000017632 00000 n 
+0000017888 00000 n 
+0000020082 00000 n 
+trailer
+<<
+/Size 22
+/Root 3 0 R
+/Info 1 0 R
+>>
+startxref
+20190
+%%EOF
